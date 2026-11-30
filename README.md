@@ -13,9 +13,10 @@ I started as a PHP/Laravel developer, ran my own small business for four years, 
 
 ## Main skills
 
-Python · TypeScript · JavaScript · SQL
-FastAPI · NestJS · React · Next.js
-PostgreSQL · MySQL · Playwright · LLM APIs · Docker · Git
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Frameworks:** FastAPI, NestJS, React, Next.js
+- **Databases:** PostgreSQL, MySQL
+- **Automation and tools:** Playwright, LLM APIs, Docker, Git
 
 ## Contact
 
